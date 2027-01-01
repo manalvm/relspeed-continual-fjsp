@@ -1,0 +1,18 @@
+{
+ "columns_that_differ": 0,
+ "us_np_median": 10.329759999876842,
+ "us_fast_median": 0.3096100001130253,
+ "encoding_us_per_decision": {
+  "None": 17.2,
+  "Estimate": 21.4,
+  "R": 41.5,
+  "R fast": 22.3
+ },
+ "play_seconds_64_episodes": {
+  "None": 0.584,
+  "Estimate": 0.62,
+  "R": 0.605,
+  "R fast": 0.608
+ },
+ "identical_episode_costs_R_and_R_fast": true
+}

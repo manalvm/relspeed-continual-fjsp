@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+3_problems_and_data/generated/
+4_raw_outputs_and_weights/

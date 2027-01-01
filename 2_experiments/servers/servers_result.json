@@ -1,0 +1,243 @@
+{
+ "seeds": [
+  600,
+  601,
+  602,
+  603,
+  604,
+  605,
+  606,
+  607,
+  608,
+  609
+ ],
+ "n": 10,
+ "tested": [
+  "S1",
+  "S2",
+  "S3"
+ ],
+ "status": "FULL",
+ "forgetting": {
+  "std_none": [
+   51.49,
+   45.97,
+   57.02
+  ],
+  "std_est": [
+   33.46,
+   22.71,
+   44.22
+  ],
+  "std_rel": [
+   37.4,
+   24.72,
+   50.08
+  ],
+  "std_one": [
+   28.63,
+   19.7,
+   37.55
+  ],
+  "std_two": [
+   51.75,
+   40.77,
+   62.72
+  ],
+  "slow_none": [
+   128.11,
+   116.13,
+   140.1
+  ],
+  "slow_est": [
+   90.59,
+   75.33,
+   105.85
+  ],
+  "slow_rel": [
+   111.9,
+   99.67,
+   124.13
+  ]
+ },
+ "forgetting_median": {
+  "std_none": 50.53,
+  "std_est": 29.64,
+  "std_rel": 32.94,
+  "std_one": 27.7,
+  "std_two": 51.0,
+  "slow_none": 126.34,
+  "slow_est": 83.85,
+  "slow_rel": 109.97
+ },
+ "collapses": {
+  "std_none": 6,
+  "std_est": 1,
+  "std_rel": 2,
+  "std_one": 0,
+  "std_two": 5,
+  "slow_none": 10,
+  "slow_est": 10,
+  "slow_rel": 10
+ },
+ "cost_in_B": {
+  "std_none": [
+   1.3,
+   1.27,
+   1.33
+  ],
+  "std_est": [
+   1.15,
+   1.1,
+   1.2
+  ],
+  "std_rel": [
+   1.16,
+   1.1,
+   1.22
+  ],
+  "std_one": [
+   1.15,
+   1.1,
+   1.2
+  ],
+  "std_two": [
+   1.3,
+   1.26,
+   1.34
+  ],
+  "slow_none": [
+   1.21,
+   1.2,
+   1.22
+  ],
+  "slow_est": [
+   1.16,
+   1.15,
+   1.18
+  ],
+  "slow_rel": [
+   1.19,
+   1.16,
+   1.21
+  ]
+ },
+ "cost_in_A_before_B": {
+  "std_none": [
+   1.06,
+   1.05,
+   1.06
+  ],
+  "std_est": [
+   1.01,
+   1.0,
+   1.02
+  ],
+  "std_rel": [
+   1.01,
+   1.01,
+   1.01
+  ],
+  "std_one": [
+   1.01,
+   1.0,
+   1.01
+  ],
+  "std_two": [
+   1.01,
+   1.0,
+   1.01
+  ],
+  "slow_none": [
+   1.06,
+   1.05,
+   1.06
+  ],
+  "slow_est": [
+   1.01,
+   1.0,
+   1.02
+  ],
+  "slow_rel": [
+   1.01,
+   1.01,
+   1.01
+  ]
+ },
+ "leak_probe_R2": [
+  -0.09,
+  -0.09,
+  -0.09
+ ],
+ "claims": {
+  "S1": {
+   "verdict": "PARTLY CONFIRMED",
+   "compared": "std_none - std_rel",
+   "D": [
+    14.09,
+    1.38,
+    26.81
+   ],
+   "D_median": 18.33,
+   "D_trimmed": 15.82,
+   "in_seeds": "7/10",
+   "p": 0.041,
+   "p_holm": 0.082,
+   "worse_in_B_upper": -6.28,
+   "worse_in_A_before_B_upper": -4.0,
+   "conditions": {
+    "p": false,
+    "mean": true,
+    "median": true,
+    "B": true,
+    "A": true
+   }
+  },
+  "S2": {
+   "verdict": "NOT CONFIRMED",
+   "compared": "slow_est - slow_rel",
+   "D": [
+    -21.31,
+    -42.19,
+    -0.43
+   ],
+   "D_median": -27.28,
+   "D_trimmed": -22.38,
+   "in_seeds": "3/10",
+   "p": 0.0527,
+   "p_holm": 0.082,
+   "worse_in_B_upper": 4.41,
+   "worse_in_A_before_B_upper": 0.49,
+   "conditions": {
+    "p": false,
+    "mean": false,
+    "median": false,
+    "B": false,
+    "A": true
+   }
+  },
+  "S3": {
+   "verdict": "CONFIRMED",
+   "compared": "std_two - std_one",
+   "D": [
+    23.12,
+    7.27,
+    38.96
+   ],
+   "D_median": 23.54,
+   "D_trimmed": 20.59,
+   "in_seeds": "9/10",
+   "p": 0.0059,
+   "p_holm": 0.0176,
+   "worse_in_B_upper": -6.79,
+   "worse_in_A_before_B_upper": 0.0,
+   "conditions": {
+    "p": true,
+    "mean": true,
+    "median": true,
+    "B": true,
+    "A": true
+   }
+  }
+ }
+}

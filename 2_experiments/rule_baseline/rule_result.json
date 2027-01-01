@@ -1,0 +1,99 @@
+{
+ "protocol": "Dispatching-rule baselines for the paper (21 December 2026). CPU only, no training. main/*.py is not edited.\n\nRules (all from fjsp.weighted_rule: earliest weighted finish time, may wait for a better busy machine):\n  static    ignores speeds. Parameters tuned on regime A validation episodes, then kept for every regime.\n  adaptive  multiplies each machine's nominal time by its estimated actual/nominal ratio: mean of the last 100\n            finished operations of that machine, read from the SAME reference history the agents receive\n            (10 episodes of the stream) and updated during the episode. Tuned on A validation episodes, then kept.\n  oracle    knows every machine's true factor (own speed x regime slowdown x mean noise). Reference only.\n  *_B       the same rule re-tuned on the new regime's validation set (it would need to be told of the change).\nTuning uses set \"rulesel\" (episodes 0..N_VAL-1); the test is the main experiment's set \"main\" (1,000 episodes per\nregime, the same episodes and reference histories as the agents). Rules have no seed: one cost per regime.\nCommand line:  python rule_baseline.py [--n-val 300] [--n-test 1000] [--workers 10]\n",
+ "n_val": 300,
+ "n_test": 1000,
+ "tuned": {
+  "static|A": [
+   [
+    0.4,
+    1.0,
+    15,
+    15,
+    0
+   ],
+   2.5212803327812403
+  ],
+  "static|B": [
+   [
+    3.5,
+    1.0,
+    15,
+    15,
+    0
+   ],
+   3.883451651270909
+  ],
+  "static|B_larger": [
+   [
+    3.5,
+    1.0,
+    15,
+    15,
+    0
+   ],
+   3.8710273425434236
+  ],
+  "adaptive|A": [
+   [
+    1.0,
+    1.0,
+    5,
+    15,
+    0
+   ],
+   2.4510572525671215
+  ],
+  "adaptive|B": [
+   [
+    0.8,
+    1.0,
+    5,
+    Infinity,
+    0
+   ],
+   3.7690920759255886
+  ],
+  "adaptive|B_larger": [
+   [
+    0.8,
+    1.0,
+    15,
+    Infinity,
+    0
+   ],
+   3.8505302276460416
+  ],
+  "oracle|A": [
+   [
+    1.0,
+    1.0,
+    5,
+    15,
+    0
+   ],
+   2.44996645198418
+  ]
+ },
+ "test": {
+  "A": {
+   "static": 2.463783765983563,
+   "adaptive": 2.3910234607070207,
+   "oracle": 2.393030531143508
+  },
+  "B": {
+   "static": 4.840182775353266,
+   "adaptive": 3.7185707739357823,
+   "oracle": 3.713036288889396,
+   "static_B": 3.786562945820985,
+   "adaptive_B": 3.6788272476089414
+  },
+  "B_larger": {
+   "static": 4.8174772790031914,
+   "adaptive": 4.278778056228334,
+   "oracle": 4.2838148609130435,
+   "static_B": 3.7685033131857217,
+   "adaptive_B": 3.768918058058186
+  }
+ },
+ "minutes": 2.7
+}

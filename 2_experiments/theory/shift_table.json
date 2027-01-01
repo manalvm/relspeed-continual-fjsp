@@ -1,0 +1,23 @@
+{
+ "B, standard": {
+  "shift_absolute": 0.43944491546724396,
+  "shift_R": 0.4825802203106313,
+  "shift_mean_reference": 0.5273338985606928,
+  "outside_absolute": 40.0,
+  "outside_R": 20.8665
+ },
+ "B', larger": {
+  "shift_absolute": 1.5380572041353537,
+  "shift_R": 0.4825802203106313,
+  "shift_mean_reference": 0.5273338985606928,
+  "outside_absolute": 100.0,
+  "outside_R": 20.8665
+ },
+ "C": {
+  "shift_absolute": 0.6591673732008657,
+  "shift_R": 0.4827202688755671,
+  "shift_mean_reference": 0.5273338985606928,
+  "outside_absolute": 60.0,
+  "outside_R": 20.819
+ }
+}

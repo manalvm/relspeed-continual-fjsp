@@ -1,0 +1,459 @@
+{
+ "seeds": [
+  "seed200",
+  "seed201",
+  "seed202",
+  "seed203",
+  "seed204",
+  "seed205",
+  "seed206",
+  "seed207",
+  "seed208",
+  "seed209",
+  "seed210",
+  "seed211"
+ ],
+ "note": "val set (200 episodes) every 2,560 episodes; costs = makespan / lower bound (lower is better); [mean, standard error] over seeds",
+ "B_agents": {
+  "B_std_none": {
+   "start_B": [
+    4.8995,
+    0.0298
+   ],
+   "final_B": [
+    3.8916,
+    0.0177
+   ],
+   "mean_B_over_training": [
+    4.0282,
+    0.0081
+   ],
+   "episodes_to_1pct": [
+    36693.3333,
+    2859.2745
+   ],
+   "episodes_to_half_gain": [
+    2560.0,
+    0.0
+   ],
+   "A_start": [
+    2.557,
+    0.0037
+   ],
+   "A_end": [
+    2.9107,
+    0.027
+   ],
+   "A_worst": [
+    2.9287,
+    0.0297
+   ],
+   "A_mean_over_training": [
+    2.7714,
+    0.0181
+   ],
+   "minutes": [
+    8.0087,
+    0.0979
+   ],
+   "n": 12
+  },
+  "B_std_est": {
+   "start_B": [
+    4.0743,
+    0.0279
+   ],
+   "final_B": [
+    3.7522,
+    0.0057
+   ],
+   "mean_B_over_training": [
+    3.843,
+    0.0125
+   ],
+   "episodes_to_1pct": [
+    27520.0,
+    1786.0334
+   ],
+   "episodes_to_half_gain": [
+    11093.3333,
+    1677.3235
+   ],
+   "A_start": [
+    2.5104,
+    0.0075
+   ],
+   "A_end": [
+    2.5235,
+    0.0063
+   ],
+   "A_worst": [
+    2.5989,
+    0.0145
+   ],
+   "A_mean_over_training": [
+    2.5354,
+    0.0038
+   ],
+   "minutes": [
+    9.3509,
+    0.1071
+   ],
+   "n": 12
+  },
+  "B_std_rel": {
+   "start_B": [
+    3.8359,
+    0.0072
+   ],
+   "final_B": [
+    3.7218,
+    0.0034
+   ],
+   "mean_B_over_training": [
+    3.7782,
+    0.004
+   ],
+   "episodes_to_1pct": [
+    27093.3333,
+    1526.218
+   ],
+   "episodes_to_half_gain": [
+    20053.3333,
+    1859.7969
+   ],
+   "A_start": [
+    2.4755,
+    0.0034
+   ],
+   "A_end": [
+    2.4997,
+    0.0058
+   ],
+   "A_worst": [
+    2.5502,
+    0.0067
+   ],
+   "A_mean_over_training": [
+    2.5042,
+    0.0034
+   ],
+   "minutes": [
+    12.2127,
+    0.1601
+   ],
+   "n": 12
+  },
+  "B_std_frozen": {
+   "start_B": [
+    4.8995,
+    0.0298
+   ],
+   "final_B": [
+    3.9746,
+    0.0136
+   ],
+   "mean_B_over_training": [
+    4.0637,
+    0.0093
+   ],
+   "episodes_to_1pct": [
+    17066.6667,
+    3772.6073
+   ],
+   "episodes_to_half_gain": [
+    3200.0,
+    459.354
+   ],
+   "A_start": [
+    2.557,
+    0.0037
+   ],
+   "A_end": [
+    2.7591,
+    0.0196
+   ],
+   "A_worst": [
+    2.778,
+    0.0198
+   ],
+   "A_mean_over_training": [
+    2.6898,
+    0.0109
+   ],
+   "minutes": [
+    6.5951,
+    0.1352
+   ],
+   "n": 12
+  },
+  "B_std_replay": {
+   "start_B": [
+    3.7283,
+    0.0151
+   ],
+   "final_B": [
+    3.2637,
+    0.0104
+   ],
+   "mean_B_over_training": [
+    3.3155,
+    0.0053
+   ],
+   "episodes_to_1pct": [
+    17706.6667,
+    3903.5814
+   ],
+   "episodes_to_half_gain": [
+    2560.0,
+    0.0
+   ],
+   "A_start": [
+    2.557,
+    0.0037
+   ],
+   "A_end": [
+    2.57,
+    0.0047
+   ],
+   "A_worst": [
+    2.6072,
+    0.0023
+   ],
+   "A_mean_over_training": [
+    2.5747,
+    0.002
+   ],
+   "minutes": [
+    8.1032,
+    0.0945
+   ],
+   "n": 12
+  },
+  "B_std_one": {
+   "start_B": [
+    4.0763,
+    0.0212
+   ],
+   "final_B": [
+    3.7718,
+    0.0191
+   ],
+   "mean_B_over_training": [
+    3.8628,
+    0.0237
+   ],
+   "episodes_to_1pct": [
+    27733.3333,
+    3036.1273
+   ],
+   "episodes_to_half_gain": [
+    13653.3333,
+    3638.6256
+   ],
+   "A_start": [
+    2.5156,
+    0.0113
+   ],
+   "A_end": [
+    2.5292,
+    0.0055
+   ],
+   "A_worst": [
+    2.5973,
+    0.0173
+   ],
+   "A_mean_over_training": [
+    2.5387,
+    0.006
+   ],
+   "minutes": [
+    8.5808,
+    0.1768
+   ],
+   "n": 12
+  },
+  "B_std_two": {
+   "start_B": [
+    4.797,
+    0.0481
+   ],
+   "final_B": [
+    3.738,
+    0.0061
+   ],
+   "mean_B_over_training": [
+    3.913,
+    0.0135
+   ],
+   "episodes_to_1pct": [
+    34133.3333,
+    2257.7078
+   ],
+   "episodes_to_half_gain": [
+    3626.6667,
+    380.5366
+   ],
+   "A_start": [
+    2.5156,
+    0.0113
+   ],
+   "A_end": [
+    2.6661,
+    0.0165
+   ],
+   "A_worst": [
+    2.746,
+    0.0286
+   ],
+   "A_mean_over_training": [
+    2.6363,
+    0.0097
+   ],
+   "minutes": [
+    8.5966,
+    0.1329
+   ],
+   "n": 12
+  },
+  "B_slow_none": {
+   "start_B": [
+    4.9329,
+    0.0206
+   ],
+   "final_B": [
+    3.8613,
+    0.0161
+   ],
+   "mean_B_over_training": [
+    4.0209,
+    0.0115
+   ],
+   "episodes_to_1pct": [
+    35840.0,
+    2655.1996
+   ],
+   "episodes_to_half_gain": [
+    3413.3333,
+    363.8626
+   ],
+   "A_start": [
+    2.557,
+    0.0037
+   ],
+   "A_end": [
+    2.8966,
+    0.0312
+   ],
+   "A_worst": [
+    2.9343,
+    0.0387
+   ],
+   "A_mean_over_training": [
+    2.7799,
+    0.0163
+   ],
+   "minutes": [
+    8.114,
+    0.1238
+   ],
+   "n": 12
+  },
+  "B_slow_est": {
+   "start_B": [
+    4.825,
+    0.0405
+   ],
+   "final_B": [
+    3.7452,
+    0.0224
+   ],
+   "mean_B_over_training": [
+    3.9195,
+    0.0182
+   ],
+   "episodes_to_1pct": [
+    36266.6667,
+    1570.3104
+   ],
+   "episodes_to_half_gain": [
+    2773.3333,
+    213.3333
+   ],
+   "A_start": [
+    2.5104,
+    0.0075
+   ],
+   "A_end": [
+    3.5533,
+    0.5096
+   ],
+   "A_worst": [
+    4.4019,
+    0.7801
+   ],
+   "A_mean_over_training": [
+    3.1993,
+    0.3128
+   ],
+   "minutes": [
+    8.9192,
+    0.1589
+   ],
+   "n": 12
+  },
+  "B_slow_rel": {
+   "start_B": [
+    3.8674,
+    0.0062
+   ],
+   "final_B": [
+    3.6946,
+    0.0041
+   ],
+   "mean_B_over_training": [
+    3.754,
+    0.0032
+   ],
+   "episodes_to_1pct": [
+    28373.3333,
+    2053.2861
+   ],
+   "episodes_to_half_gain": [
+    10666.6667,
+    1692.0587
+   ],
+   "A_start": [
+    2.4755,
+    0.0034
+   ],
+   "A_end": [
+    2.5151,
+    0.0046
+   ],
+   "A_worst": [
+    2.5535,
+    0.0087
+   ],
+   "A_mean_over_training": [
+    2.5137,
+    0.0024
+   ],
+   "minutes": [
+    12.235,
+    0.127
+   ],
+   "n": 12
+  }
+ },
+ "A_training_minutes": {
+  "A_none": 7.6,
+  "A_est": 8.39,
+  "A_rel": 10.67
+ },
+ "parameters": {
+  "A_est": 166931,
+  "A_none": 166803,
+  "A_rel": 166931
+ }
+}

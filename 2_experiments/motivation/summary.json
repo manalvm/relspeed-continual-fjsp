@@ -1,0 +1,104 @@
+{
+ "quick": false,
+ "complete": true,
+ "python": "3.13.16",
+ "torch": "2.11.0+cu130",
+ "tests": "52/52",
+ "episodes": 51200,
+ "seeds_finished": 30,
+ "seeds_planned": 30,
+ "end_of_training": {
+  "hidden_worse_in": "24/30",
+  "p_sign_test": 0.0014,
+  "hidden": [
+   15.88,
+   14.46,
+   17.3
+  ],
+  "flagged": [
+   10.38,
+   8.41,
+   12.35
+  ],
+  "difference": [
+   5.5,
+   3.25,
+   7.75
+  ],
+  "median_hidden": 16.64,
+  "median_flagged": 8.22,
+  "sd_hidden": 3.81,
+  "sd_flagged": 5.28
+ },
+ "late_average": {
+  "hidden_worse_in": "25/30",
+  "p_sign_test": 0.0003,
+  "hidden": [
+   13.89,
+   12.46,
+   15.32
+  ],
+  "flagged": [
+   8.78,
+   7.13,
+   10.42
+  ],
+  "difference": [
+   5.11,
+   3.3,
+   6.93
+  ],
+  "median_hidden": 14.32,
+  "median_flagged": 7.26,
+  "sd_hidden": 3.83,
+  "sd_flagged": 4.39
+ },
+ "mark_forced": {
+  "hidden_worse_in": "14/30",
+  "p_sign_test": 0.8555,
+  "hidden": [
+   15.76,
+   14.12,
+   17.41
+  ],
+  "flagged": [
+   16.02,
+   14.93,
+   17.11
+  ],
+  "difference": [
+   -0.26,
+   -2.1,
+   1.59
+  ],
+  "median_hidden": 16.57,
+  "median_flagged": 16.03,
+  "sd_hidden": 4.4,
+  "sd_flagged": 2.92
+ },
+ "primary": "hidden forgets more in most seeds",
+ "stage4": {
+  "hidden": {
+   "forgetting_exists": true,
+   "sd_over_mean": 0.24,
+   "stable_enough": true
+  },
+  "flagged": {
+   "forgetting_exists": true,
+   "sd_over_mean": 0.51,
+   "stable_enough": true
+  },
+  "ready": true
+ },
+ "A_agent_mark_forced": [
+  0.16,
+  0.08,
+  0.24
+ ],
+ "cost_in_B_hidden_minus_flagged_percent": [
+  0.6,
+  0.1,
+  1.1
+ ],
+ "total_hours_this_session": 6.18
+}

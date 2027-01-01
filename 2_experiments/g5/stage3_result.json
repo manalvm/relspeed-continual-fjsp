@@ -1,0 +1,412 @@
+{
+ "protocol": "factory protocol of 5e: agent.py PPO, 51,200 episodes per stage, B continues from the A weights",
+ "seeds": [
+  900,
+  901,
+  902,
+  903,
+  904,
+  905,
+  906,
+  907,
+  908,
+  909
+ ],
+ "n": 10,
+ "status": "FULL",
+ "stop": [],
+ "forgetting": {
+  "std_none": [
+   14.74,
+   12.29,
+   17.2
+  ],
+  "slow_none": [
+   13.72,
+   10.97,
+   16.47
+  ],
+  "std_est": [
+   1.34,
+   0.66,
+   2.02
+  ],
+  "slow_est": [
+   16.65,
+   -5.11,
+   38.41
+  ],
+  "std_rel": [
+   0.26,
+   -0.25,
+   0.77
+  ],
+  "slow_rel": [
+   0.35,
+   0.09,
+   0.6
+  ],
+  "std_f2": [
+   13.18,
+   9.64,
+   16.72
+  ],
+  "slow_f2": [
+   15.5,
+   12.41,
+   18.59
+  ],
+  "std_f2abs": [
+   14.62,
+   12.82,
+   16.41
+  ],
+  "slow_f2abs": [
+   15.03,
+   10.87,
+   19.18
+  ]
+ },
+ "forgetting_median": {
+  "std_none": 15.57,
+  "slow_none": 13.64,
+  "std_est": 1.46,
+  "slow_est": 7.0,
+  "std_rel": 0.2,
+  "slow_rel": 0.37,
+  "std_f2": 13.07,
+  "slow_f2": 15.99,
+  "std_f2abs": 14.15,
+  "slow_f2abs": 13.33
+ },
+ "collapses": {
+  "std_none": 0,
+  "slow_none": 0,
+  "std_est": 0,
+  "slow_est": 1,
+  "std_rel": 0,
+  "slow_rel": 0,
+  "std_f2": 0,
+  "slow_f2": 0,
+  "std_f2abs": 0,
+  "slow_f2abs": 0
+ },
+ "cost": {
+  "std_none": {
+   "A0": 2.4158,
+   "A1": 2.772,
+   "B0": 4.7858,
+   "B1": 3.7702
+  },
+  "slow_none": {
+   "A0": 2.4158,
+   "A1": 2.7473,
+   "B0": 4.8244,
+   "B1": 3.7405
+  },
+  "std_est": {
+   "A0": 2.3887,
+   "A1": 2.4206,
+   "B0": 3.9354,
+   "B1": 3.6426
+  },
+  "slow_est": {
+   "A0": 2.3887,
+   "A1": 2.7843,
+   "B0": 4.6442,
+   "B1": 3.6373
+  },
+  "std_rel": {
+   "A0": 2.369,
+   "A1": 2.3751,
+   "B0": 3.7668,
+   "B1": 3.6269
+  },
+  "slow_rel": {
+   "A0": 2.369,
+   "A1": 2.3772,
+   "B0": 3.7655,
+   "B1": 3.5898
+  },
+  "std_f2": {
+   "A0": 2.4138,
+   "A1": 2.7318,
+   "B0": 4.6305,
+   "B1": 3.7591
+  },
+  "slow_f2": {
+   "A0": 2.4138,
+   "A1": 2.7879,
+   "B0": 4.688,
+   "B1": 3.7136
+  },
+  "std_f2abs": {
+   "A0": 2.4114,
+   "A1": 2.7637,
+   "B0": 4.554,
+   "B1": 3.7141
+  },
+  "slow_f2abs": {
+   "A0": 2.4114,
+   "A1": 2.7737,
+   "B0": 4.6554,
+   "B1": 3.7443
+  }
+ },
+ "raw_makespan": {
+  "std_none": {
+   "A0": 140.1646,
+   "A1": 160.943,
+   "B0": 277.7557,
+   "B1": 218.7072
+  },
+  "slow_none": {
+   "A0": 140.1646,
+   "A1": 159.5394,
+   "B0": 840.1,
+   "B1": 650.9873
+  },
+  "std_est": {
+   "A0": 138.5934,
+   "A1": 140.4649,
+   "B0": 228.306,
+   "B1": 211.2958
+  },
+  "slow_est": {
+   "A0": 138.5934,
+   "A1": 161.5967,
+   "B0": 808.7112,
+   "B1": 633.067
+  },
+  "std_rel": {
+   "A0": 137.4576,
+   "A1": 137.8165,
+   "B0": 218.4952,
+   "B1": 210.3887
+  },
+  "slow_rel": {
+   "A0": 137.4576,
+   "A1": 137.9378,
+   "B0": 655.3612,
+   "B1": 624.7889
+  },
+  "std_f2": {
+   "A0": 140.0382,
+   "A1": 158.5909,
+   "B0": 268.7688,
+   "B1": 218.0642
+  },
+  "slow_f2": {
+   "A0": 140.0382,
+   "A1": 161.8806,
+   "B0": 816.3795,
+   "B1": 646.3584
+  },
+  "std_f2abs": {
+   "A0": 139.9115,
+   "A1": 160.4856,
+   "B0": 264.3123,
+   "B1": 215.448
+  },
+  "slow_f2abs": {
+   "A0": 139.9115,
+   "A1": 161.0609,
+   "B0": 810.7099,
+   "B1": 651.6771
+  }
+ },
+ "L": {
+  "std_none": 26.9613,
+  "slow_none": 28.997,
+  "std_est": 8.0397,
+  "slow_est": 27.7285,
+  "std_rel": 3.8585,
+  "slow_rel": 4.8953,
+  "std_f2": 23.2342,
+  "slow_f2": 26.2636,
+  "std_f2abs": 22.6145,
+  "slow_f2abs": 24.3526
+ },
+ "W": {
+  "std_none": 0.4668,
+  "slow_none": 0.442,
+  "std_est": 0.4041,
+  "slow_est": 0.4031,
+  "std_rel": 0.3979,
+  "slow_rel": 0.3902,
+  "std_f2": 0.4722,
+  "slow_f2": 0.436,
+  "std_f2abs": 0.4665,
+  "slow_f2abs": 0.4484
+ },
+ "claims": {
+  "T1": {
+   "verdict": "NOT CONFIRMED",
+   "compared": "std_rel - std_f2",
+   "D": [
+    -12.92,
+    -16.36,
+    -9.47
+   ],
+   "D_median": -13.12,
+   "F2_wins": "0/10",
+   "p": 0.002,
+   "p_holm": 0.0156,
+   "worse_in_A_before_B_upper": 2.12,
+   "conditions": {
+    "p": true,
+    "mean": false,
+    "median": false,
+    "seeds": false,
+    "A_before_B": false
+   }
+  },
+  "T2": {
+   "verdict": "NOT CONFIRMED",
+   "compared": "slow_rel - slow_f2",
+   "D": [
+    -15.15,
+    -18.31,
+    -12.0
+   ],
+   "D_median": -15.53,
+   "F2_wins": "0/10",
+   "p": 0.002,
+   "p_holm": 0.0156,
+   "worse_in_A_before_B_upper": 2.12,
+   "conditions": {
+    "p": true,
+    "mean": false,
+    "median": false,
+    "seeds": false,
+    "A_before_B": false
+   }
+  },
+  "T3": {
+   "verdict": "NOT CONFIRMED",
+   "compared": "std_est - std_f2",
+   "D": [
+    -11.84,
+    -15.46,
+    -8.21
+   ],
+   "D_median": -11.34,
+   "F2_wins": "0/10",
+   "p": 0.002,
+   "p_holm": 0.0156,
+   "worse_in_A_before_B_upper": 1.49,
+   "conditions": {
+    "p": true,
+    "mean": false,
+    "median": false,
+    "seeds": false,
+    "A_before_B": false
+   }
+  },
+  "T4": {
+   "verdict": "NOT CONFIRMED",
+   "compared": "slow_est - slow_f2",
+   "D": [
+    1.15,
+    -19.82,
+    22.12
+   ],
+   "D_median": -6.29,
+   "F2_wins": "1/10",
+   "p": 1.0,
+   "p_holm": 1.0,
+   "worse_in_A_before_B_upper": 1.49,
+   "conditions": {
+    "p": false,
+    "mean": false,
+    "median": false,
+    "seeds": false,
+    "A_before_B": false
+   }
+  },
+  "T5": {
+   "verdict": "NOT CONFIRMED",
+   "compared": "std_none - std_f2",
+   "D": [
+    1.57,
+    -3.43,
+    6.56
+   ],
+   "D_median": 2.78,
+   "F2_wins": "7/10",
+   "p": 0.4922,
+   "p_holm": 1.0,
+   "worse_in_A_before_B_upper": 0.16,
+   "conditions": {
+    "p": false,
+    "mean": false,
+    "median": false,
+    "seeds": false,
+    "A_before_B": true
+   }
+  },
+  "T6": {
+   "verdict": "NOT CONFIRMED",
+   "compared": "slow_none - slow_f2",
+   "D": [
+    -1.78,
+    -4.43,
+    0.88
+   ],
+   "D_median": -2.34,
+   "F2_wins": "4/10",
+   "p": 0.1758,
+   "p_holm": 0.8789,
+   "worse_in_A_before_B_upper": 0.16,
+   "conditions": {
+    "p": false,
+    "mean": false,
+    "median": false,
+    "seeds": false,
+    "A_before_B": true
+   }
+  },
+  "T7": {
+   "verdict": "NOT CONFIRMED",
+   "compared": "std_f2abs - std_f2",
+   "D": [
+    1.44,
+    -2.03,
+    4.91
+   ],
+   "D_median": 1.86,
+   "F2_wins": "6/10",
+   "p": 0.3613,
+   "p_holm": 1.0,
+   "worse_in_A_before_B_upper": 0.32,
+   "conditions": {
+    "p": false,
+    "mean": false,
+    "median": false,
+    "seeds": false,
+    "A_before_B": true
+   }
+  },
+  "T8": {
+   "verdict": "NOT CONFIRMED",
+   "compared": "slow_f2abs - slow_f2",
+   "D": [
+    -0.47,
+    -4.69,
+    3.74
+   ],
+   "D_median": -0.63,
+   "F2_wins": "5/10",
+   "p": 0.7969,
+   "p_holm": 1.0,
+   "worse_in_A_before_B_upper": 0.32,
+   "conditions": {
+    "p": false,
+    "mean": false,
+    "median": false,
+    "seeds": false,
+    "A_before_B": true
+   }
+  }
+ }
+}
