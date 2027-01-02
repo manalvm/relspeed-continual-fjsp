@@ -1,6 +1,6 @@
 # Relative, Not Absolute: Peer-Relative Speed Encoding Against Catastrophic Forgetting
 
-Material for the paper "Relative, Not Absolute: Peer-Relative Speed Encoding Against Catastrophic Forgetting in Continual Graph Reinforcement Learning for Flexible Job-Shop Scheduling".
+Material for the paper RelSpeed: Preventing Catastrophic Forgetting in GNN-Based Manufacturing Scheduling Under Machine Slowdowns".
 
 | Folder | Contents |
 |---|---|
